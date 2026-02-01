@@ -1,0 +1,8 @@
+.wheatherInfo {
+  text-align: center;
+}
+
+.wheather {
+  display: flex;
+  justify-content: center;
+}
